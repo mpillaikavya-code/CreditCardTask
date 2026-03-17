@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CreditCardApi.Api/CreditCardApi.Api.csproj" />
+  <Project Path="CreditCardApi.Tests/CreditCardApi.Tests.csproj" />
+</Solution>
